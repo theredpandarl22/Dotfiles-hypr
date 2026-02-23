@@ -1,0 +1,119 @@
+{
+    "layer": "top",
+    "monitor": "HDMI-A-3",
+    "visable": "false",
+    "exclusive": true,
+    "modules-left": ["custom/launcher", "hyprland/workspaces", "mpris"],
+    "modules-center": ["clock", "custom/swaync"],
+    "modules-right": ["custom/btop", "pulseaudio", "bluetooth"],
+    "margin": "0 0 0 0",
+   
+   
+   
+   
+   
+   
+   
+   // MODULES
+
+
+
+   // Workspaces (Hyprland)
+  "hyprland/workspaces": {
+    "on-scroll-up": "hyprctl dispatch workspace r-1",
+    "on-scroll-down": "hyprctl dispatch workspace r+1",
+    "on-click": "activate",
+    "active-only": false,
+    "all-outputs": true,
+    "format": "{}",
+    "format-icons": {
+      "urgent": "",
+      "active": "",
+      "default": ""
+    },
+    "persistent-workspaces": {
+      "*": 5
+    }
+  },
+   
+   
+   
+   
+   
+    "clock": {
+    "tooltip-format": "<big>{:%A, %d.%B %Y }</big>\n<tt><small>{calendar}</small></tt>",
+    "format": " {:%I:%M %p}", // Changed to 12-hour format
+    "interval": 1
+},
+
+
+
+
+    "custom/launcher": {
+            "format":"   ",
+            "tooltip": false,
+            "on-click": "exec ~/.config/rofi/launchers/type-6/launcher.sh",
+
+
+    },
+
+
+
+
+    "pulseaudio": {
+        "format": "   ",
+        "on-click": "pavucontrol",
+        "tooltip": true,
+        "scroll-step": 5
+
+
+    },
+
+
+
+   "custom/btop": {
+    "format": "   ",
+    "tooltip": "Open Btop Resource Monitor",
+    "on-click": "kitty -e btop"
+  },
+
+
+
+  "bluetooth": {
+      "format": "   ",
+      "on-click": "blueman-manager"
+
+
+  },
+
+
+  "mpris": {
+    "format": "   ",
+    "format-paused": "   ",
+    "player": "playerctld", // Follows the currently active player
+    "max-length": 40,
+    "tooltip": true,
+    "on-click": "playerctl play-pause",
+    "on-scroll-up": "playerctl next",
+    "on-scroll-down": "playerctl previous"
+},
+
+
+  "custom/swaync": {
+      "format": "   ",
+      "return-type": "json",
+      "exec": "/home/nick/.config/waybar/scripts/swaync_notifications.sh",
+      "on-click": "/home/nick/.config/waybar/scripts/swaync_notifications.sh --toggle",
+      "interval": 5,
+      "tooltip": "true"
+
+
+
+  },
+
+
+
+
+}
+
+

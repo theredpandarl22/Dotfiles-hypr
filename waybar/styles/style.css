@@ -1,0 +1,157 @@
+@import "/home/nick/.config/waybar/colors.css";
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Quando, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    margin-top: 1px;
+    margin-bottom: 1px;
+    margin-left: 1px;
+    margin-right: 1px;
+}
+
+window#waybar {
+    background: #000000;
+    color: white;
+}
+
+
+
+
+
+tooltip {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: white;
+}
+
+
+
+#workspaces {
+    background: transparent;
+    padding: 0px;
+    margin: 2px 2px;
+    border-radius: 12px;
+    border-right: 2px solid @on_error;
+    border-width: 4px;
+
+
+}
+
+#workspaces button {
+    padding: 0px 0px;
+    background: transparent;
+    color: white;
+    border-bottom: 3px solid transparent;
+}
+
+#workspaces button.focused {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#clock {
+    background-color: #000000;
+    border-radius: 10px;
+    border-left: 2px solid #ffffff;
+    border-width: 2px;
+    color: aqua;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
+
+#custom-launcher {
+        font-size: 15px;
+        background-image: url('../../Pictures/waybar-icons/64px-Astral_Knowledge_Condition_Icon.webp.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        padding: 2px;
+        border-radius: 12px;
+        border-right: 2px solid @on_error;
+        border-width: 4px;
+
+}
+
+
+
+#pulseaudio {
+    font-size: 15px;
+    background-image: url('../../Pictures/waybar-icons/64px-Bardic_Inspiration_Condition_Icon.webp.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2px;
+
+
+}
+
+
+#custom-btop {
+    font-size: 15px;
+    background-image: url('../../Pictures/waybar-icons/64px-Detect_Thoughts_Condition_Icon.webp.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2px;
+    border-left: solid @on_error;
+    border-radius: 12px;
+    border-width: 4px;
+
+
+
+}
+
+
+
+#bluetooth {
+    font-size: 15px;
+    background-image: url('../../Pictures/waybar-icons/64px-Divine_Sense_Condition_Icon.webp.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2px;
+}
+
+
+
+#mpris {
+        font-size: 15px;
+        background-image: url('../../Pictures/waybar-icons/64px-Bladesinging_Condition_Icon.webp.png');
+        background-repeat: no-repeat;
+        background-position: left;
+        background-size: contain;
+        padding: 2px;
+        border-radius: 12px;
+        border-right: 2px solid @on_error;
+        border-width: 4px;
+
+
+}
+
+
+#custom-swaync {
+    font-size: 15px;
+        background-image: url('../../Pictures/waybar-icons/64px-Arcane_Lock_Condition_Icon.webp.png');
+        background-repeat: no-repeat;
+        background-position: left;
+        background-size: contain;
+        padding: 2px;
+        border-radius: 12px;
+        border-right: 2px solid #ffffff;
+        border-width: 2px;
+}

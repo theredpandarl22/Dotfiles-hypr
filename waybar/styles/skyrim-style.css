@@ -1,0 +1,168 @@
+@import "/home/nick/.config/waybar/colors.css";
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Quando, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    margin-top: 1px;
+    margin-bottom: 1px;
+    margin-left: 1px;
+    margin-right: 1px;
+}
+
+window#waybar {
+    background: transparent;
+    color: white;
+}
+
+
+
+
+
+tooltip {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: white;
+}
+
+
+
+#workspaces {
+    background: #b84028;
+    padding: 0px;
+    margin: 2px;
+    border-radius: 100px ;
+    border-right: 2px solid silver;
+    border-left: 2px solid silver;
+    border-bottom: 2px solid silver;
+    border-top: 2px solid silver;
+    border-width: 2px;
+
+}
+
+#workspaces button {
+    padding: 0px 0px;
+    background: transparent;
+    color: white;
+    border-bottom: 3px solid transparent;
+}
+
+#workspaces button.focused {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#clock {
+    background-color: #246c48;
+    border-radius: 100px;
+    border-right: 2px solid silver;
+    border-left: 2px solid silver;
+    border-top: 2px solid silver;
+    border-bottom: 2px solid silver;
+    border-width: 2px;
+    color: silver;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
+
+#custom-launcher {
+        font-size: 24px;
+        background-image: url('/home/nick/Pictures/waybar-icons/SR-achievement-Reader.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        padding: 0px;
+        margin: 4px;
+        border-radius: 90px;
+        border-right: 2px solid #b84028;
+        border-bottom: 2px solid #b84028;
+        border-left: 2px solid #b84028;
+        border-top: 2px solid #b84028;
+        border-width: 3px;
+
+}
+
+
+
+#pulseaudio {
+    font-size: 24px;
+    background-image: url('/home/nick/Pictures/waybar-icons/Dawnstar_undiscovered.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border: 2px solid #0879d6;
+    padding: 2px;
+    margin: 4px;
+    border-radius: 100px;
+    border-width: 3px;
+    
+
+
+}
+
+
+#custom-btop {
+    font-size: 24px;
+    background-image: url('/home/nick/Pictures/waybar-icons/SR-achievement-Architect.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2px;
+    margin: 4px;
+    border-radius: 100px;
+    border-width: 3px;
+    border: 4px solid #0879d6;
+
+
+
+}
+
+
+
+#bluetooth {
+    font-size: 24px;
+    background-image: url('/home/nick/Pictures/waybar-icons/Whiterun.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2px;
+    margin: 4px;
+    border-radius: 100px;
+    border-width: 3px;
+    border: 4px solid #0879d6;
+
+}
+
+
+
+#mpris {
+        font-size: 24px;
+        background-image: url('/home/nick/Pictures/waybar-icons/Dawnstar.svg');
+        background-repeat: no-repeat;
+        background-position: left;
+        background-size: contain;
+        padding: 0px;
+        margin: 4px;
+        border-radius: 90px;
+        border-right: 2px solid #b84028;
+        border-bottom: 2px solid #b84028;
+        border-left: 2px solid #b84028;
+        border-top: 2px solid #b84028;
+        border-width: 3px;
+
+
+}
